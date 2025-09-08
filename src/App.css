@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+.card-container {
+  display: flex;
+  gap: 20px; /* card er moddhe space */
+  flex-wrap: wrap; /* responsive layout */
+}
+
+.card {
+  background-color: #f8f8f8;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  width: 200px;
+  text-align: center;
+}
